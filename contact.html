@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | PawProfiles</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="full-bleed">
+    <a href="index.html"><img src="images/logo.png" alt="PawProfiles Logo"></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="breeds.html">Breed Directory</a>
+      <a href="care.html">Dog Care</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <section id="contact" class="main-content">
+    <h1 class="section-title">Get In Touch</h1>
+    
+    <div class="contact-container">
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p>We'd love to hear from you! Whether you have questions about dog breeds, need care advice, or want to share your feedback, our team is here to help.</p>
+        
+        <div class="contact-method">
+          <img src="https://cdn-icons-png.flaticon.com/512/3178/3178158.png" alt="Email">
+          <div>
+            <h3>Email Us</h3>
+            <p>PawProfiles@gmail.com</p>
+            <p>We typically respond within 24-48 hours.</p>
+          </div>
+        </div>
+        
+        <div class="contact-method">
+          <img src="https://cdn-icons-png.flaticon.com/512/455/455705.png" alt="Phone">
+          <div>
+            <h3>Call Us</h3>
+            <p>+1 (555) 123-4567</p>
+            <p>Monday - Friday, 9:00 AM - 6:00 PM EST</p>
+          </div>
+        </div>
+        
+        <div class="contact-method">
+          <img src="https://cdn-icons-png.flaticon.com/512/684/684809.png" alt="Location">
+          <div>
+            <h3>Visit Us</h3>
+            <p>123 Pet Lovers Lane</p>
+            <p>New York, NY 10001</p>
+            <p>By appointment only</p>
+          </div>
+        </div>
+        
+        <div class="social-media">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="#" class="social-icon">FB</a>
+            <a href="#" class="social-icon">TW</a>
+            <a href="#" class="social-icon">IG</a>
+            <a href="#" class="social-icon">YT</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="contact-form-container">
+        <h2>Send Us a Message</h2>
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Full Name*</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address*</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Subject*</label>
+            <select id="subject" name="subject" required>
+              <option value="">Select a subject</option>
+              <option value="general">General Inquiry</option>
+              <option value="breed">Breed Information</option>
+              <option value="care">Care Advice</option>
+              <option value="partnership">Partnership Opportunities</option>
+              <option value="feedback">Feedback</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Your Message*</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>How can I find the right dog breed for my lifestyle?</h3>
+        <p>Visit our <a href="breeds.html">Breed Directory</a> to explore different breeds and their characteristics. We recommend considering factors like energy level, size, grooming needs, and temperament when choosing a breed that fits your lifestyle.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you offer dog training services?</h3>
+        <p>While we provide training resources and advice, we don't offer in-person training. Check our <a href="care.html">Dog Care</a> section for training tips, or contact us for recommendations on professional trainers in your area.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I submit my dog's story or photo to be featured?</h3>
+        <p>We'd love to feature your furry friend! Please email us at PawProfiles@gmail.com with "Feature Submission" in the subject line, along with your dog's photo and story.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="full-bleed">
+    <div class="footer-content">
+      <div class="footer-about">
+        <h3>PawProfiles</h3>
+        <p>Your trusted source for dog breed information, care tips, and training advice.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="breeds.html">Breeds</a>
+        <a href="care.html">Care & Training</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p>Email: PawProfiles@gmail.com</p>
+        <p>Phone: +1 (555) 123-4567</p>
+        <div class="social-links">
+          <a href="#" class="social-icon">FB</a>
+          <a href="#" class="social-icon">TW</a>
+          <a href="#" class="social-icon">IG</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 PawProfiles. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+<script src="main.js"></script>
+</html>
